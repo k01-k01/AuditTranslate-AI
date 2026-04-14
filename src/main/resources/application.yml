@@ -1,0 +1,67 @@
+# 审计翻译系统配置
+spring:
+  application:
+    name: audit-translation-system
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/audit_translation?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true}
+    username: ${SPRING_DATASOURCE_USERNAME:root}
+    password: ${SPRING_DATASOURCE_PASSWORD:2wsxcde3}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  # Redis配置
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      database: 0
+      timeout: 5000ms
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 50MB
+
+# MyBatis配置
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.example.demo_test.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+server:
+  port: 8080
+
+# JWT配置
+jwt:
+  secret: ${JWT_SECRET:mySecretKeyForHS256AlgorithmMustBeAtLeast256BitsLong!}
+  expiration: ${JWT_EXPIRATION:86400000}  # 24小时（毫秒）
+  header: Authorization
+  prefix: Bearer
+
+# DeepSeek API配置
+deepseek:
+  api-key: ${DEEPSEEK_API_KEY:sk-your-api-key}
+  base-url: ${DEEPSEEK_BASE_URL:https://api.deepseek.com}
+  model: ${DEEPSEEK_MODEL:deepseek-chat}
+
+# Embedding服务配置
+embedding:
+  base-url: ${EMBEDDING_BASE_URL:http://localhost:8000}
+  timeout: ${EMBEDDING_TIMEOUT:120000}
+
+# 日志配置
+logging:
+  level:
+    com.example: DEBUG
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# Actuator配置
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always

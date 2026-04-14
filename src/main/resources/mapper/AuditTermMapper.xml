@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" 
+    "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.demo_test.mapper.AuditTermMapper">
+    
+    <resultMap id="BaseResultMap" type="com.example.demo_test.entity.AuditTerm">
+        <id column="id" property="id"/>
+        <result column="chinese" property="chinese"/>
+        <result column="english" property="english"/>
+        <result column="category" property="category"/>
+        <result column="description" property="description"/>
+        <result column="vector_id" property="vectorId"/>
+        <result column="created_at" property="createdAt"/>
+        <result column="updated_at" property="updatedAt"/>
+    </resultMap>
+    
+    <select id="findAll" resultMap="BaseResultMap">
+        SELECT * FROM audit_terms ORDER BY id
+    </select>
+    
+    <select id="findById" resultMap="BaseResultMap">
+        SELECT * FROM audit_terms WHERE id = #{id}
+    </select>
+    
+    <insert id="insert" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO audit_terms (chinese, english, category, description, vector_id, created_at, updated_at)
+        VALUES (#{chinese}, #{english}, #{category}, #{description}, #{vectorId}, NOW(), NOW())
+    </insert>
+    
+    <update id="update">
+        UPDATE audit_terms 
+        SET chinese = #{chinese},
+            english = #{english},
+            category = #{category},
+            description = #{description},
+            vector_id = #{vectorId},
+            updated_at = NOW()
+        WHERE id = #{id}
+    </update>
+    
+    <delete id="deleteById">
+        DELETE FROM audit_terms WHERE id = #{id}
+    </delete>
+</mapper>

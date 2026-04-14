@@ -1,0 +1,56 @@
+一、国际会计准则（IFRS）核心术语对照
+1.International Financial Reporting Standards - 国际财务报告准则（IFRS）
+2.International Accounting Standards - 国际会计准则（IAS）
+3.Fair Value Measurement - 公允价值计量
+4.Business Combination - 企业合并
+5.Consolidated Financial Statements - 合并财务报表
+6.Joint Arrangement - 合营安排
+7.Impairment of Assets - 资产减值
+8.Provisions, Contingent Liabilities and Contingent Assets - 预计负债、或有负债和或有资产
+9.Revenue from Contracts with Customers - 客户合同收入
+10.Leases - 租赁
+11.Financial Instruments - 金融工具
+12.Related Party Disclosures - 关联方披露
+13.Earnings Per Share - 每股收益
+14.Interim Financial Reporting - 中期财务报告
+15.Discontinued Operations - 终止经营
+二、跨国审计业务专属表述翻译
+1.海外子公司审计 - Audit of Overseas Subsidiaries
+2.跨境审计证据 - Cross-border Audit Evidence
+3.国际审计准则遵循性 - Compliance with International Standards on Auditing (ISA)
+4.外币财务报表折算 - Translation of Foreign Currency Financial Statements
+5.转让定价审计 - Transfer Pricing Audit
+6.跨境税务合规审计 - Cross-border Tax Compliance Audit
+7.海外经营风险评估 - Risk Assessment of Overseas Operations
+8.国际会计师事务所联审 - Joint Audit by International Accounting Firms
+9.外汇折算差额 - Foreign Currency Translation Difference
+10.境外关联交易审计 - Audit of Overseas Related Party Transactions
+11.全球合并审计范围 - Global Consolidated Audit Scope
+12.海外审计监管合规 - Compliance with Overseas Audit Supervision
+13.多币种账务审计 - Multi-currency Accounting Audit
+14.国际财务信息披露 - International Financial Information Disclosure
+15.跨境审计工作底稿复核 - Cross-border Audit Working Paper Review
+三、跨国审计长句翻译实操范例
+1.本次对境外子公司的审计工作，结合当地适用的审计准则与国际审计准则（ISA）执行，同时考虑了东道国的外汇管制、税务法规等特殊监管要求。
+The audit of the overseas subsidiary was conducted in conjunction with the applicable local auditing standards and International Standards on Auditing (ISA), while taking into account the special regulatory requirements such as foreign exchange control and tax laws of the host country.
+2.外币财务报表折算采用时态法，资产和负债项目按资产负债表日的即期汇率折算，所有者权益项目除未分配利润外按发生时的即期汇率折算。
+The temporal method is adopted for the translation of foreign currency financial statements: asset and liability items are translated at the spot exchange rate on the balance sheet date, and equity items (excluding retained earnings) are translated at the spot exchange rate on the transaction date.
+3.我们在审计海外关联交易过程中，重点核查了交易定价的公允性，确认其符合独立交易原则，未发现存在通过关联交易转移利润、规避税务的情形。
+In the audit of overseas related party transactions, we focused on verifying the fairness of transaction pricing, confirmed that it complies with the arm's length principle, and found no circumstances of profit transfer or tax avoidance through related party transactions.
+4.因海外子公司所在国审计监管机构要求，本次审计额外执行了针对当地反洗钱法规遵循性的专项核查程序，并获取了充分、适当的审计证据。
+Due to the requirements of the audit supervision authority of the country where the overseas subsidiary is located, we additionally performed special verification procedures on compliance with local anti-money laundering laws and regulations in this audit, and obtained sufficient and appropriate audit evidence.
+5.跨国审计中，审计证据的获取存在跨境传递延迟、语言差异、监管规则冲突等问题，我们通过与当地联审事务所协作、采用电子审计证据平台等方式予以解决。
+In cross-border audits, the acquisition of audit evidence faces problems such as delayed cross-border transmission, language differences and conflicts of regulatory rules, which we have solved by cooperating with local joint audit firms and adopting an electronic audit evidence platform.
+6.被审计单位的全球合并财务报表，已按照 IFRS 10 的规定，将所有控制的海外实体纳入合并范围，合并抵销分录的编制符合准则要求。
+The entity's global consolidated financial statements have included all controlled overseas entities in the consolidation scope in accordance with the provisions of IFRS 10, and the preparation of consolidation offset entries complies with the standard requirements.
+四、跨国审计翻译特殊原则
+1.涉及各国专属审计 / 税务术语时，需结合东道国官方译法与行业通用译法，优先采用国际会计师联合会（IFAC）推荐表述。
+When involving country-specific audit/tax terms, combine the official translation of the host country with the industry general translation, and prioritize the expressions recommended by the International Federation of Accountants (IFAC).
+2.外汇、汇率相关表述翻译，需准确区分 “折算（Translation）” 与 “兑换（Conversion）”，避免概念混淆。
+In the translation of foreign exchange and exchange rate related expressions, accurately distinguish between "Translation" and "Conversion" to avoid conceptual confusion.
+3.跨国审计报告中的 “重大事项说明”，翻译时需保持句式正式、逻辑清晰，关键风险表述与原文语义完全一致，无模糊化处理。
+For the "explanation of material matters" in cross-border audit reports, maintain a formal sentence structure and clear logic in translation, and ensure that the expression of key risks is completely consistent with the original text without obfuscation.
+4.与海外监管机构沟通的审计文件，翻译需遵循 “直译为主、意译为辅” 原则，专业术语与监管机构官方文件保持统一。
+For audit documents communicated with overseas regulatory authorities, the translation shall follow the principle of "literal translation as the main, free translation as the supplement", and professional terms shall be consistent with the official documents of the regulatory authorities.
+5.多语言审计证据翻译时，需保留原文关键信息（如签字、日期、公章表述），译文标注对应原文语种，便于溯源核查。
+When translating multi-language audit evidence, retain the key information of the original text (such as signature, date and official seal expression), and mark the corresponding original language in the translation for easy traceability and verification.

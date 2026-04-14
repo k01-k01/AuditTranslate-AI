@@ -1,0 +1,20 @@
+  The auditor shall plan and perform an audit with professional skepticism, recognizing that circumstances may exist that cause the financial statements to be materially misstated.
+审计师应当保持职业怀疑态度规划和执行审计工作，意识到可能存在导致财务报表存在重大错报的情形。 
+  Professional judgment is essential to the proper conduct of an audit. It is necessary in particular regarding decisions about materiality and audit risk.
+职业判断是恰当执行审计工作的核心，尤其在确定重要性水平和审计风险的相关决策中不可或缺。 
+  The auditor shall obtain sufficient appropriate audit evidence to be able to draw reasonable conclusions on which to base the audit opinion.
+审计师应当获取充分、适当的审计证据，以此得出合理结论，作为形成审计意见的基础。 
+  Audit evidence is all the information used by the auditor in arriving at the conclusions on which the audit opinion is based, and includes the information contained in the accounting records underlying the financial statements and other information.
+审计证据是审计师为得出审计意见结论所使用的所有信息，包括财务报表所依据的会计记录中的信息和其他信息。 
+  The auditor shall identify and assess the risks of material misstatement of the financial statements, whether due to fraud or error, through understanding the entity and its environment, including the entity's internal control.
+审计师应当通过了解被审计单位及其环境（包括被审计单位内部控制），识别和评估财务报表因舞弊或错误导致的重大错报风险。 
+  Internal control is a process designed, implemented and maintained by those charged with governance, management and other personnel to provide reasonable assurance about the achievement of an entity's objectives with regard to reliability of financial reporting, effectiveness and efficiency of operations, and compliance with applicable laws and regulations.
+内部控制是由治理层、管理层和其他人员设计、执行和维护的流程，旨在为被审计单位实现财务报告可靠性、经营效率和效果以及遵守适用法律法规的目标提供合理保证。 
+  When obtaining audit evidence from external sources, the auditor shall evaluate the reliability of that evidence.
+当从外部来源获取审计证据时，审计师应当评估该证据的可靠性。 
+  The audit report shall be in writing and shall contain a clear expression of the auditor's opinion on the financial statements.
+审计报告应当以书面形式出具，且应当清晰表达审计师对财务报表的审计意见。 
+  If the financial statements are prepared in accordance with a fair presentation framework, the auditor's opinion shall state whether the financial statements present fairly, in all material respects, the financial position, financial performance and cash flows of the entity.
+若财务报表依据公允列报框架编制，审计师的意见应当说明财务报表是否在所有重大方面公允反映了被审计单位的财务状况、经营成果和现金流量。 
+  Emphasis of matter paragraph shall be included in the audit report if the auditor considers it necessary to draw users' attention to a matter presented or disclosed in the financial statements that, in the auditor's judgment, is of such importance that it is fundamental to users' understanding of the financial statements.
+若审计师认为有必要提醒报表使用者关注财务报表中列报或披露的某一事项，且根据其判断该事项对使用者理解财务报表至关重要，则应当在审计报告中增加强调事项段。

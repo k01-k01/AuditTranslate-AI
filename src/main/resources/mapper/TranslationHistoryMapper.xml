@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" 
+    "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.demo_test.mapper.TranslationHistoryMapper">
+    
+    <resultMap id="BaseResultMap" type="com.example.demo_test.entity.TranslationHistory">
+        <id column="id" property="id"/>
+        <result column="source_text" property="sourceText"/>
+        <result column="translated_text" property="translatedText"/>
+        <result column="source_language" property="sourceLanguage"/>
+        <result column="target_language" property="targetLanguage"/>
+        <result column="translation_type" property="translationType"/>
+        <result column="context" property="context"/>
+        <result column="user_feedback" property="userFeedback"/>
+        <result column="feedback_comment" property="feedbackComment"/>
+        <result column="created_at" property="createdAt"/>
+    </resultMap>
+    
+    <select id="findAll" resultMap="BaseResultMap">
+        SELECT * FROM translation_history ORDER BY created_at DESC
+    </select>
+    
+    <select id="findById" resultMap="BaseResultMap">
+        SELECT * FROM translation_history WHERE id = #{id}
+    </select>
+    
+    <insert id="insert" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO translation_history (source_text, translated_text, source_language, target_language, 
+                                         translation_type, context, user_feedback, feedback_comment, created_at)
+        VALUES (#{sourceText}, #{translatedText}, #{sourceLanguage}, #{targetLanguage},
+                #{translationType}, #{context}, #{userFeedback}, #{feedbackComment}, NOW())
+    </insert>
+    
+    <update id="update">
+        UPDATE translation_history 
+        SET source_text = #{sourceText},
+            translated_text = #{translatedText},
+            source_language = #{sourceLanguage},
+            target_language = #{targetLanguage},
+            translation_type = #{translationType},
+            context = #{context},
+            user_feedback = #{userFeedback},
+            feedback_comment = #{feedbackComment}
+        WHERE id = #{id}
+    </update>
+    
+    <delete id="deleteById">
+        DELETE FROM translation_history WHERE id = #{id}
+    </delete>
+</mapper>

@@ -1,0 +1,159 @@
+# =============================================================================
+# Docker Compose - 审计翻译系统
+# 一键启动所有服务
+# =============================================================================
+
+services:
+  # -----------------------------------------------------------------------------
+  # MySQL 数据库
+  # -----------------------------------------------------------------------------
+  mysql:
+    image: mysql:8.0
+    container_name: audit-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-rootpass123}
+      MYSQL_DATABASE: audit_translation
+      MYSQL_USER: ${MYSQL_USER:-audituser}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-auditpass123}
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./src/main/resources/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    networks:
+      - audit-network
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # -----------------------------------------------------------------------------
+  # Redis 缓存
+  # -----------------------------------------------------------------------------
+  redis:
+    image: redis:7-alpine
+    container_name: audit-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - audit-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # -----------------------------------------------------------------------------
+  # Embedding 服务 (Python FastAPI)
+  # -----------------------------------------------------------------------------
+  embedding:
+    build:
+      context: .
+      dockerfile: Dockerfile.embedding
+    container_name: audit-embedding
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY}
+      DEEPSEEK_BASE_URL: ${DEEPSEEK_BASE_URL:-https://api.deepseek.com}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-chat}
+      MODELS_BASE_PATH: /models
+    volumes:
+      - /d/project/models:/models:ro
+      - embedding_data:/app/vector_store
+    networks:
+      - audit-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  # -----------------------------------------------------------------------------
+  # Spring Boot 后端服务
+  # -----------------------------------------------------------------------------
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: audit-backend
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      # MySQL配置
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/audit_translation?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true
+      SPRING_DATASOURCE_USERNAME: ${MYSQL_USER:-audituser}
+      SPRING_DATASOURCE_PASSWORD: ${MYSQL_PASSWORD:-auditpass123}
+      # Redis配置
+      SPRING_DATA_REDIS_HOST: redis
+      SPRING_DATA_REDIS_PORT: 6379
+      # JWT配置
+      JWT_SECRET: ${JWT_SECRET:-mySecretKeyForHS256AlgorithmMustBeAtLeast256BitsLong!}
+      JWT_EXPIRATION: ${JWT_EXPIRATION:-86400000}
+      # DeepSeek配置
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY}
+      DEEPSEEK_BASE_URL: ${DEEPSEEK_BASE_URL:-https://api.deepseek.com}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-chat}
+      # Embedding服务配置
+      EMBEDDING_BASE_URL: http://embedding:8000
+      EMBEDDING_TIMEOUT: ${EMBEDDING_TIMEOUT:-120000}
+    volumes:
+      - backend_logs:/app/logs
+    networks:
+      - audit-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/actuator/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      embedding:
+        condition: service_healthy
+
+  # -----------------------------------------------------------------------------
+  # Vue 前端 (Nginx)
+  # -----------------------------------------------------------------------------
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: audit-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    networks:
+      - audit-network
+    depends_on:
+      - backend
+
+# =============================================================================
+# 网络配置
+# =============================================================================
+networks:
+  audit-network:
+    driver: bridge
+
+# =============================================================================
+# 卷配置 - 数据持久化
+# =============================================================================
+volumes:
+  mysql_data:
+  redis_data:
+  embedding_data:
+  backend_logs:

@@ -1,0 +1,38 @@
+# Embedding Service Dependencies (CPU version of torch)
+
+# LangChain Framework
+langchain==1.2.15
+langchain-core==1.2.27
+langchain-community==0.4.1
+langchain-openai==1.1.12
+langchain-chroma==1.1.0
+langchain-huggingface==1.2.1
+langchain-text-splitters==1.1.1
+
+# LangGraph (for Agent)
+langgraph==1.1.6
+
+# LangSmith
+langsmith==0.7.26
+
+# Vector Database
+chromadb==1.5.6
+
+# Embedding Models
+sentence-transformers==5.3.0
+
+# Reranker Model
+transformers==4.57.6
+# torch==2.11.0  # CPU version - 在 Dockerfile 中单独安装
+
+# Document Processing
+python-docx==1.1.0
+
+# Web Framework
+fastapi==0.135.3
+uvicorn==0.44.0
+pydantic==2.12.5
+python-multipart==0.0.9
+
+# Utilities
+numpy==1.26.4

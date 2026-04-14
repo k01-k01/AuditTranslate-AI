@@ -1,0 +1,38 @@
+一、审计业务类型翻译规范
+1.财务报表审计 - Financial Statement Audit
+2.内部控制审计 - Internal Control Audit
+3.专项审计 - Special-Purpose Audit
+4.合规审计 - Compliance Audit
+5.经营审计 - Operational Audit
+6.离任审计 - Succession Audit / Exit Audit
+7.合并报表审计 - Consolidated Financial Statement Audit
+8.中期审计 - Interim Audit
+二、审计工作流程核心表述翻译
+1.制定审计计划 - Formulate the audit plan
+2.执行风险评估程序 - Perform risk assessment procedures
+3.实施控制测试 - Perform tests of controls
+4.实施实质性程序 - Perform substantive procedures
+5.编制审计工作底稿 - Prepare audit working papers
+6.进行审计沟通 - Conduct audit communication
+7.出具审计报告 - Issue the audit report
+8.完成审计归档 - Complete audit documentation filing
+三、审计高频专业表述（长句）翻译
+1.本审计工作按照中国注册会计师审计准则的规定执行，我们独立于被审计单位，并履行了职业道德方面的其他责任。
+This audit was conducted in accordance with the Standards on Auditing for Certified Public Accountants of China. We are independent of the audited entity and have fulfilled other ethical responsibilities.
+2.经审计，我们认为，被审计单位的财务报表在所有重大方面按照企业会计准则的规定编制，公允反映了其期末财务状况以及当期的经营成果和现金流量。
+Based on the audit, we believe that the financial statements of the audited entity have been prepared in accordance with the Accounting Standards for Business Enterprises in all material respects, and fairly reflect its financial position at the end of the period, as well as its operating results and cash flows for the current period.
+3.由于受审计范围限制，我们无法对存货的账面价值获取充分、适当的审计证据，因此无法判断相关错报对财务报表的影响程度。
+Due to the limitation of the audit scope, we are unable to obtain sufficient and appropriate audit evidence regarding the carrying value of inventory, and thus cannot determine the extent of the impact of the relevant misstatement on the financial statements.
+4.被审计单位管理层对财务报表的真实性、完整性和合法性承担主要责任，我们的责任是对财务报表发表审计意见。
+The management of the audited entity bears the primary responsibility for the authenticity, completeness and legality of the financial statements, and our responsibility is to express an audit opinion on the financial statements.
+5.审计过程中，我们发现被审计单位存在应收账款坏账准备计提不足的情形，已提请管理层进行调整。
+During the audit, we identified that the audited entity had insufficient provision for bad debts of accounts receivable, and have requested the management to make adjustments.
+四、审计翻译通用原则
+1.专业术语采用审计行业通用译法，保持前后文一致，禁止随意替换。
+Professional terms shall adopt the general translation in the audit industry, remain consistent in the context, and arbitrary replacement is prohibited.
+2.长句翻译遵循英文表达习惯，合理拆分从句，避免直译导致的语句晦涩。
+For long sentence translation, follow English expression habits, split clauses reasonably, and avoid obscure sentences caused by literal translation.
+3.审计报告等正式文书翻译，保持句式严谨、表述准确，不添加冗余修饰词。
+The translation of formal documents such as audit reports shall maintain rigorous sentence structure and accurate expression, without adding redundant modifiers.
+4.涉及金额、时间、准则编号的内容，翻译时需精准核对，确保与原文完全一致。
+For content involving amounts, time and standard numbers, accurate verification is required during translation to ensure complete consistency with the original text.
