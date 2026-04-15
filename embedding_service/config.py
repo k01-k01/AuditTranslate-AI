@@ -18,7 +18,7 @@ BGE_RERANKER_MODEL_PATH = f"{MODELS_BASE_PATH}/bge-reranker-v2-m3"
 BERT_CHINESE_MODEL_PATH = f"{MODELS_BASE_PATH}/bert-base-chinese"
 
 # DeepSeek API配置
-DEEPSEEK_API_KEY = "sk-ca3a416198f140d2842750976c6a5e75"
+DEEPSEEK_API_KEY = ""
 DEEPSEEK_BASE_URL = "https://api.deepseek.com"
 DEEPSEEK_MODEL = "deepseek-chat"
 
